@@ -27,6 +27,7 @@
 | [0009-palindrome-number](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0067-add-binary) |
 ## Recursion
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 | [0020-valid-parentheses](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0067-add-binary) |
 ## Sliding Window
 |  |
 | ------- |
@@ -82,4 +84,12 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0035-search-insert-position) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0067-add-binary) |
+## Simulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/shashidahryr18/Shashidhar-Leet-Code/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
